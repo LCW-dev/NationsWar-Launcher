@@ -1,0 +1,84 @@
+# Nations War - Custom Language File
+
+[ejs.app]
+title = "Nations War"
+
+[ejs.landing]
+mediaGitHubURL = "https://github.com/LCW-dev/NationsWar-Launcher"
+mediaXURL = "#"
+mediaInstagramURL = "#"
+mediaYouTubeURL = "#"
+mediaDiscordURL = "#"
+launchButton = "JOUER"
+launchButtonPlaceholder = "&#8226; Nations War"
+serverStatus = "SERVEUR"
+serverStatusPlaceholder = "HORS LIGNE"
+newsButton = "NEWS"
+launchDetails = "Patientez.."
+newsErrorLoadSpan = "Chargement des news.."
+newsErrorFailedSpan = "Erreur de chargement"
+newsErrorRetryButton = "Réessayer"
+newsErrorNoneSpan = "Aucune news"
+settingsTooltip = "Paramètres"
+
+[ejs.login]
+loginSubheader = "CONNEXION MINECRAFT"
+loginButtonText = "CONNEXION"
+loginRememberMeText = "se souvenir de moi ?"
+
+[ejs.loginOptions]
+loginOptionsTitle = "Options de connexion"
+loginWithMicrosoft = "Se connecter avec Microsoft"
+cancelButton = "Annuler"
+
+[ejs.settings]
+navHeaderText = "Paramètres"
+navAccount = "Compte"
+navMods = "Mods"
+navJava = "Java"
+navLauncher = "Launcher"
+navAbout = "A propos"
+navUpdates = "Mises à jour"
+navDone = "Fermer"
+sourceGithubLink = "https://github.com/LCW-dev/NationsWar-Launcher"
+supportLink = "https://github.com/LCW-dev/NationsWar-Launcher/issues"
+aboutTitle = "Nations War"
+sourceGithub = "GitHub"
+support = "Support"
+checkForUpdates = "Vérifier les mises à jour"
+
+[ejs.welcome]
+welcomeHeader = "NATIONS WAR"
+welcomeDescription = "Bienvenue sur Nations War ! Un serveur Minecraft moddé inspiré de NationsGlory. Forme ton équipe, claim tes chunks, développe ton industrie avec Create et prépare-toi à la guerre. Armes à feu, missiles et stratégie : chaque décision compte."
+welcomeDescCTA = "Clique pour commencer l'aventure."
+continueButton = "CONTINUER"
+
+[js.discord]
+waiting = "Dans le launcher.."
+state = "Nations War"
+
+[js.landing.discord]
+loading = "Chargement.."
+joining = "Connexion au serveur.."
+joined = "En jeu sur Nations War !"
+
+[js.landing.launch]
+pleaseWait = "Patientez.."
+
+[js.landing.dlAsync]
+loadingServerInfo = "Chargement des infos serveur.."
+pleaseWait = "Patientez.."
+validatingFileIntegrity = "Vérification des fichiers.."
+downloadingFiles = "Téléchargement des fichiers.."
+preparingToLaunch = "Préparation du lancement.."
+launchingGame = "Lancement du jeu.."
+doneEnjoyServer = "C'est parti ! Bon jeu !"
+
+[js.landing.selectedServer]
+noSelection = "Nations War"
+loading = "Chargement.."
+
+[js.landing.serverStatus]
+server = "SERVEUR"
+offline = "HORS LIGNE"
+players = "JOUEURS"

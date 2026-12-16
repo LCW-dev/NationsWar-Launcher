@@ -1,0 +1,51 @@
+appId: 'nationswar-launcher'
+productName: 'Nations War'
+artifactName: '${productName}-setup-${version}.${ext}'
+
+copyright: 'Copyright © 2026 LCW-dev'
+
+asar: true
+compression: 'maximum'
+
+files:
+  - '!{dist,.gitignore,.vscode,docs,dev-app-update.yml,.nvmrc,eslint.config.mjs}'
+
+extraResources:
+  - 'libraries'
+
+# Windows Configuration
+win: 
+  target: 
+    - target: 'nsis'
+      arch: 'x64'
+
+# Windows Installer Configuration
+nsis:
+  oneClick: false
+  perMachine: false
+  allowElevation: true
+  allowToChangeInstallationDirectory: true
+
+# macOS Configuration
+mac:
+  target:
+    - target: 'dmg'
+      arch:
+        - 'x64'
+        - 'arm64'
+  artifactName: '${productName}-setup-${version}-${arch}.${ext}'
+  category: 'public.app-category.games'
+
+# Linux Configuration
+linux: 
+  target: 'AppImage'
+  maintainer: 'LCW-dev'
+  vendor: 'LCW-dev'
+  synopsis: 'Nations War - Minecraft Modded Launcher'
+  description: 'Launcher Nations War pour rejoindre le serveur moddé. Mods, configurations et mises à jour gérés automatiquement.'
+  category: 'Game'
+
+
+directories:
+  buildResources: 'build'
+  output: 'dist'
